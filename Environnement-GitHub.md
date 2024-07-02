@@ -1,5 +1,5 @@
 ## Description
-Ceci est un guide sur le tableau Kanban et la mise en place du pipeline à l'aide de GitHub Actions
+Ceci est un guide sur le fonctionnement du tableau Kanban et la mise en place du pipeline à l'aide de GitHub Actions.
 
 ## Tableau Kanban
 
