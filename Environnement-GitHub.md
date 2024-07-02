@@ -1,7 +1,7 @@
 ## Description
 Ceci est un guide sur le tableau Kanban et la mise en place du pipeline à l'aide de GitHub Actions
 
-### Tableau Kanban
+## Tableau Kanban
 
 Nous utilisons le même tableau Kanban que le projet Metrics lors du laboratoire 1
 
@@ -14,16 +14,16 @@ Ce tableau comporte cinq colonnes:
 
 Pour les colonnes **Backlog** et **Terminée**, des déclencheurs ont été configuré lors de la création et la fermeture des tâches.
 
-### Modèles et étiquettes
+## Modèles et étiquettes
 
 Nous utilisons les mêmes [modèles](https://github.com/Mathieu-CTL/metrics-e24-grp1-eq8/wiki/Environnement-GitHub#création-des-modèles-personnalisés) et [étiquettes](https://github.com/Mathieu-CTL/metrics-e24-grp1-eq8/wiki/Environnement-GitHub#création-des-étiquettes) trouvés dans le projet sur les métriques.
 
-### Pipeline CI avec GitHub Actions
+## Pipeline CI avec GitHub Actions
 
 Un pipeline d'intégration continue est mis en place pour s'assurer que chaque nouvelle version de l'application est fonctionnelle. À chaque fois qu'un changement est fait dans le _main_ (commit et push), le pipeline est déclenché. Notre pipeline accompli trois tâches:
 -  **tests** qui lance les tests d'intégration de l'application. Si les tests échouent, les tâches qui suivront ne seront pas exécutées. 
 -  **linting et formatting** qui s'assure que la qualité de code de l'application est correct.
 -  **build et deploy** qui lance la création des images docker de l'application avec un tag latest et un autre avec un tag unique. Pour ce dernier, nous avons choisi de mettre le _github.run_id_ car il sera toujours unique. Cette dernière étape ne sera pas lancer si les tests ne passent pas.
 
-### Politique des branches
+## Politique des branches
 Le style [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow) est utilisé pour nos branches.
