@@ -13,3 +13,10 @@ Ce tableau comporte cinq colonnes:
 -  **Terminée** qui contient les tâches accomplies qui fait pars du projet. Lorsque le pull-request a été accepté et la tâche est terminée.
 
 Pour les colonnes **Backlog** et **Terminée**, des déclencheurs ont été configuré lors de la création et la fermeture des tâches.
+
+### Pipeline CI avec GitHub Actions
+
+Un pipeline d'intégration continue est mis en place pour s'assurer que chaque nouvelle version de l'application est fonctionnelle. À chaque fois qu'un changement est fait dans le _main_ (commit et push), le pipeline est déclenché. Notre pipeline accompli trois tâches:
+-  **tests** lance les tests d'intégration de l'application. Si les tests échouent, les tâches qui suivront ne seront pas exécutées. 
+-  **linting et formatting** s'assure que la qualité de code de l'application est correct.
+-  **build et deploy** lance la création des images docker de l'application avec un tag latest et un autre avec un tag unique. Pour ce dernier, nous avons choisi de mettre le github.run_id car il sera toujours unique.
