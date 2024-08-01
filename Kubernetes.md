@@ -8,4 +8,4 @@ Ce fichier définit un déploiement Kubernetes nommé oxygencs-deployment dans l
 
 ### pod.yaml
 
-Même fonction que celui de pod.yaml Metrics(https://github.com/Mathieu-CTL/metrics-e24-grp1-eq8/wiki/Kubernetes#podyaml) mais juste que le pod est nommé *oxygencs-pod* et l'image est *log680equipe8/oxygencs:latest*
+Même fonction que celui de [pod.yaml Metrics](https://github.com/Mathieu-CTL/metrics-e24-grp1-eq8/wiki/Kubernetes#podyaml) mais juste que le pod est nommé *oxygencs-pod* et l'image est *log680equipe8/oxygencs:latest*
