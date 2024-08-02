@@ -25,5 +25,7 @@ Un pipeline d'intégration continue est mis en place pour s'assurer que chaque n
 -  **linting et formatting** qui s'assure que la qualité de code de l'application est correct.
 -  **build et deploy** qui lance la création et le déploiement des images docker de l'application avec un tag latest et un autre avec un tag unique. Pour ce dernier, nous avons choisi de mettre le `github.run_id` car il sera toujours unique. Cette dernière étape ne sera pas lancer si les tests ne passent pas.
 
+### Les étapes du pipeline
+Le pipeline de Oxygencs suit les mêmes étapes de celui des métriques, voir [ici](https://github.com/Mathieu-CTL/metrics-e24-grp1-eq8/wiki/Environnement-GitHub#%C3%A9tapes-de-notre-pipeline)
 ## Politique des branches
 Le style [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow) est utilisé pour nos branches.
